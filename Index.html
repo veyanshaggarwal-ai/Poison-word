@@ -1,0 +1,61 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Poison Words</title>
+
+<style>
+body {
+    margin: 0;
+    background: black;
+    font-family: Arial;
+    color: white;
+}
+.video-container {
+    position: fixed;
+    width: 100%;
+    height: 100%;
+}
+iframe {
+    width: 100%;
+    height: 100%;
+    border: none;
+}
+.overlay {
+    position: absolute;
+    bottom: 30px;
+    width: 100%;
+    text-align: center;
+}
+.btn {
+    display: inline-block;
+    margin: 10px;
+    padding: 12px 25px;
+    border-radius: 5px;
+    text-decoration: none;
+    color: white;
+    font-weight: bold;
+}
+.youtube { background: red; }
+.instagram { background: #e1306c; }
+</style>
+
+</head>
+<body>
+
+<div class="video-container">
+    <iframe 
+        src="https://www.youtube.com/embed/OZ9W1_8hkdQ?autoplay=1&mute=1&controls=0&loop=1&playlist=OZ9W1_8hkdQ"
+        allow="autoplay">
+    </iframe>
+
+    <div class="overlay">
+        <h1>Poison Words</h1>
+        <a href="https://youtube.com/@veyanshaggarwal-ai" class="btn youtube">YouTube</a>
+        <a href="https://instagram.com/meenakshi" class="btn instagram">Instagram</a>
+    </div>
+</div>
+
+</body>
+</html>
